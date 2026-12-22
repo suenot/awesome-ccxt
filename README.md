@@ -64,6 +64,7 @@ Thanks to all the [contributors](https://github.com/suenot/awesome-ccxt/graphs/c
 - [Trading-indicator](https://github.com/thanhnguyennguyen/trading-indicator) - fetch data with ccxt and generate indicators
 - [pmxt](https://github.com/pmxt-dev/pmxt) - The ccxt for prediction markets: a unified api for trading across prediction markets.
 - [LumiBot](https://github.com/Lumiwealth/lumibot) - #python, #backtesting, backtesting and live trading framework that uses ccxt for crypto exchanges; the same strategy code runs in backtest and live.
+- [bytx](https://github.com/byttrade-org/bytx) - #python, #asyncio, typed async SDK built on ccxt: orders sized in the base coin, unified TP/SL across exchanges, reconnecting order book streams, paper trading. Source-available license.
 
 ## Trading terminals
 
